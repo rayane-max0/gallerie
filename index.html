@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma galerie interactive et accessible</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="addTabFocus()">
+
+  <h1>Galerie de photos interactive et accessible</h1>
+  <p id="image">Survolez ou sélectionnez une image ci-dessous pour l'afficher ici</p>
+
+  <div class="gallery">
+    <img src="images/OIP.jpg"  onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    <img src="images/OIP (1).jpg" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    <img src="images/OIP (2).jpg"  onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    <img src="images/OIP (3).jpg"  onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    <img src="images/OIP (4).jpg" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    <img src="images/OIP (5).jpg" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

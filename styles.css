@@ -1,0 +1,21 @@
+#image {
+  margin: 20px auto;
+  padding: 40px;
+  width: 80%;
+  height: 300px;
+  background-color: #ddd;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  font-size: 18px;
+}
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.gallery img {
+  width: 150px;
+  height: 100px;
+  cursor: pointer;
+}
